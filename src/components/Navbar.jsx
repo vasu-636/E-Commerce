@@ -1,4 +1,3 @@
-// src/components/Navbar.jsx
 import { useSelector, useDispatch } from 'react-redux'
 import { setSearchQuery } from '../features/products/productsSlice'
 

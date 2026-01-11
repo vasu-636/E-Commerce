@@ -1,4 +1,3 @@
-// src/components/ProductGrid.jsx
 import { useSelector } from 'react-redux'
 import ProductCard from './ProductCard'
 

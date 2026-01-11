@@ -1,11 +1,8 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit'
-
-
-// Async thunk (simulating server interaction)
 export const addToCartAsync = createAsyncThunk(
 'cart/addToCartAsync',
 async (product) => {
-await new Promise(res => setTimeout(res, 500)) // simulate API delay
+await new Promise(res => setTimeout(res, 500))
 return product
 }
 )
